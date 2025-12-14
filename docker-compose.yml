@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+    container_name: ci3-app
+    volumes:
+      - ./app:/var/www/html
+      - ./docker/apache/vhost.conf:/etc/apache2/sites-available/000-default.conf
+    ports:
+      - "8080:80"
+    restart: "no"
+
+  db:
+    image: mysql:5.7
+    container_name: ci3-db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: ci3
+      MYSQL_USER: ci3user
+      MYSQL_PASSWORD: ci3pass
+    ports:
+      - "3307:3306"
+    volumes:
+      - dbdata:/var/lib/mysql
+    restart: "no"
+
+volumes:
+  dbdata:

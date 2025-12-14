@@ -1,0 +1,18 @@
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+     Active: inactive (dead) since Tue 2025-11-25 11:12:38 WIB; 45s ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+    Process: 31674 ExecStart=/usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock (code=exited, status=0/SUCCESS)
+   Main PID: 31674 (code=exited, status=0/SUCCESS)
+
+Nov 25 11:12:37 haedaraf-desktop systemd[1]: Stopping Docker Application Container Engine...
+Nov 25 11:12:37 haedaraf-desktop dockerd[31674]: time="2025-11-25T11:12:37.527414763+07:00" level=info msg="Processing signal 'terminated'"
+Nov 25 11:12:37 haedaraf-desktop dockerd[31674]: time="2025-11-25T11:12:37.587811842+07:00" level=info msg="ignoring event" container=2cbf30ad40fb2e97eebb278da957f99547be2ad056bce853f24119cc06f5c1b2 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 25 11:12:37 haedaraf-desktop dockerd[31674]: time="2025-11-25T11:12:37.609744867+07:00" level=warning msg="ShouldRestart failed, container will not be restarted" container=2cbf30ad40fb2e97eebb278da957f99547be2ad056bce853f24119cc06f5c1b2 daemonShuttingDown=true error="restart canceled" execDuration=2m20.336332571s exitStatus="{0 2025-11-25 04:12:37.576042646 +0000 UTC}" hasBeenManuallyStopped=false restartCount=0
+Nov 25 11:12:38 haedaraf-desktop dockerd[31674]: time="2025-11-25T11:12:38.649896441+07:00" level=info msg="ignoring event" container=3481c4b94cc27ff52d58bb9bc31e59f4429d2f28ed2d694c8664e6ad6fce35dc module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 25 11:12:38 haedaraf-desktop dockerd[31674]: time="2025-11-25T11:12:38.675387798+07:00" level=warning msg="ShouldRestart failed, container will not be restarted" container=3481c4b94cc27ff52d58bb9bc31e59f4429d2f28ed2d694c8664e6ad6fce35dc daemonShuttingDown=true error="restart canceled" execDuration=2m21.396828147s exitStatus="{0 2025-11-25 04:12:38.633580523 +0000 UTC}" hasBeenManuallyStopped=false restartCount=0
+Nov 25 11:12:38 haedaraf-desktop dockerd[31674]: time="2025-11-25T11:12:38.915756687+07:00" level=info msg="stopping event stream following graceful shutdown" error="<nil>" module=libcontainerd namespace=moby
+Nov 25 11:12:38 haedaraf-desktop dockerd[31674]: time="2025-11-25T11:12:38.916593382+07:00" level=info msg="Daemon shutdown complete"
+Nov 25 11:12:38 haedaraf-desktop systemd[1]: docker.service: Succeeded.
+Nov 25 11:12:38 haedaraf-desktop systemd[1]: Stopped Docker Application Container Engine.
