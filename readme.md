@@ -24,7 +24,7 @@ Before running this project, make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/haedaraf/task-codeigniter3.git
 cd CodeIgniter-3.1.13
 ```
 
